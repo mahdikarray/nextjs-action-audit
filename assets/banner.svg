@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="nextjs-action-audit banner">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#09090b"/><stop offset="100%" stop-color="#18181b"/></linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#f8fafc"/><stop offset="100%" stop-color="#38bdf8"/></linearGradient>
+  </defs>
+  <rect width="1200" height="300" rx="18" fill="url(#bg)"/>
+  <rect x="48" y="34" width="120" height="4" rx="2" fill="url(#bar)"/>
+  <text x="48" y="122" fill="#f8fafc" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="48" font-weight="700">nextjs-action-audit</text>
+  <text x="48" y="168" fill="#d4d4d8" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="22">Next.js App Router &amp; Server Actions auditor · Auth · Validation · DB Pooling · RSC · Redirects</text>
+  <text x="48" y="232" fill="#7dd3fc" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="16">NEXT-001..008 · 'use server' · 'use client' · Mongoose/MongoDB · NEXT_REDIRECT</text>
+  <text x="48" y="268" fill="#a1a1aa" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="14">8 rules · SARIF 2.1.0 · SKILL.md · stdio MCP · GitHub Action · Apache-2.0 · 0 runtime deps</text>
+</svg>

@@ -1,0 +1,27 @@
+{
+  "name": "nextjs-action-audit",
+  "version": "1.0.0",
+  "description": "Zero-dependency Next.js App Router & Server Actions auditor (missing auth, missing validation, client env leaks, uncached MongoDB/Mongoose connections, try/catch redirect trap, raw ObjectId/RSC serialization, open redirects, unsafe HTML) with SKILL.md, MCP, SARIF, and GitHub Action.",
+  "type": "module",
+  "license": "Apache-2.0",
+  "author": "Mahdi Karray <mahdii.karray@gmail.com> (https://github.com/mahdikarray)",
+  "homepage": "https://github.com/mahdikarray/nextjs-action-audit",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mahdikarray/nextjs-action-audit.git"
+  },
+  "bin": {
+    "nextjs-action-audit": "./src/cli.mjs"
+  },
+  "exports": {
+    ".": "./src/scanner.mjs"
+  },
+  "files": ["src/", "skills/", "action.yml", "README.md", "LICENSE"],
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "scan:fixtures": "node src/cli.mjs scan fixtures/patched --format text --fail-on medium",
+    "check": "npm test && npm run scan:fixtures"
+  },
+  "engines": { "node": ">=20.0.0" },
+  "keywords": ["nextjs", "server-actions", "app-router", "react", "mongodb", "mongoose", "security", "linter", "agent-skills", "mcp", "sarif", "github-action", "zero-dependency"]
+}
